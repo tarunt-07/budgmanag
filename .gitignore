@@ -1,0 +1,13 @@
+app
+app.exe
+app.js
+app.wasm
+*.o
+*.obj
+*.exe
+emsdk/
+emscripten_temp_*/
+output_screenshots/
+index.js
+index.wasm
+summary_report.txt
